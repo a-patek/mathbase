@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import MediaTicker from "@/components/MediaTicker";
 
 export const metadata: Metadata = {
   title: "Collaborations & Media | MathBase",
@@ -9,6 +10,8 @@ export const metadata: Metadata = {
 export default function CollaborationsSponsorsPage() {
   return <main className="mb-collab-page">
     <header className="mb-collab-intro"><div><span>COLLABORATIONS & MEDIA</span><h1>Math grows through <em>community.</em></h1><p>Events, creative partnerships, sponsors, and stories that carry Math Base beyond the screen.</p></div><a className="mb-button-primary" href="https://www.instagram.com/math.base24/" target="_blank" rel="noreferrer">Follow on Instagram <span>↗</span></a></header>
+
+    <MediaTicker />
 
     <section className="mb-collab-hero">
       <div><span>YALE MMATHS 2026</span><h2>Showing up for the mathematics—and the people around it.</h2><p>Math Base traveled to Yale MMATHS for a day centered on creative problem solving and mathematical community. The experience reflects what the project is built for: making serious mathematics feel social, welcoming, and worth sharing.</p><dl><div><dt>Yale</dt><dd>New Haven, CT</dd></div><div><dt>MMATHS</dt><dd>2026 competition</dd></div><div><dt>Math Base</dt><dd>In the community</dd></div></dl></div>
@@ -25,7 +28,12 @@ export default function CollaborationsSponsorsPage() {
       <figure><Image src="/media/study-session.jpg" alt="Math Base students working together" fill sizes="(max-width: 760px) 100vw, 30vw"/><figcaption>Ideas taking shape together</figcaption></figure>
     </section>
 
-    <section className="mb-collab-section"><header><span>PRESS & STORIES</span><h2>Math Base in the media.</h2></header><div className="mb-media-grid"><a href="https://www.tapinto.net/towns/hamilton-and-robbinsville/sections/education/articles/why-robbinsville-high-school-students-created-app-that-now-reaches-thousands" target="_blank" rel="noreferrer" className="mb-media-card mb-tapinto-card"><b>TAP<span>into</span></b><div><span>EDUCATION FEATURE</span><h3>Why Robbinsville High School students created an app that now reaches thousands</h3><p>Read the local story behind Math Base, its student founders, and the need that inspired the platform.</p><strong>Read the article ↗</strong></div></a><a href="https://www.instagram.com/p/De0HmgGAZ4p/" target="_blank" rel="noreferrer" className="mb-media-card mb-instagram-card"><Image src="/media/instagram.png" alt="" width={48} height={48}/><div><span>FEATURED POST</span><h3>Follow the story on Instagram.</h3><p>See the Math Base post and stay close to new events, milestones, and mathematics.</p><strong>View on Instagram ↗</strong></div></a></div></section>
+    <section className="mb-collab-section"><header><span>PRESS & STORIES</span><h2>Math Base in the media.</h2></header><div className="mb-media-grid">
+      <a href="https://thesouthasiantimes.info/New-Jersey/news/making-advanced-mathematics-accessible-to-high-schoolers/10637" target="_blank" rel="noreferrer" className="mb-media-card mb-sat-card"><b>The South Asian Times</b><div><span>RECENT PRESS · NOVEMBER 2026</span><h3>Making advanced mathematics accessible to high schoolers</h3><p>A feature on Math Base’s student-led mission, educational resources, competitions, and growing national reach.</p><strong>Read the article ↗</strong></div></a>
+      <a href="/media/math-base-south-asian-times.pdf" target="_blank" rel="noreferrer" className="mb-media-card mb-clipping-card"><Image src="/media/math-base-south-asian-times.png" alt="South Asian Times feature page about Math Base" width={792} height={1080}/><div><span>PRESS CLIPPING</span><h3>Read the feature as it appeared in print.</h3><p>Open the full-page newspaper clipping.</p><strong>Open the PDF ↗</strong></div></a>
+      <a href="https://youthtoday.org/2026/11/mathbase-grew-out-math-opportunities-wanted-school/" target="_blank" rel="noreferrer" className="mb-media-card mb-youth-today-card"><b>Youth Today</b><div><span>YOUTH PERSPECTIVES · NOVEMBER 25, 2026</span><h3>MathBase grew out of the math opportunities we wanted in school</h3><p>Ahaan Pathak and Ayaan Saini share why they founded MathBase, how student leadership shaped it, and why accessible enrichment matters.</p><strong>Read the article ↗</strong></div></a>
+      <a href="https://www.tapinto.net/towns/hamilton-and-robbinsville/sections/education/articles/why-robbinsville-high-school-students-created-app-that-now-reaches-thousands" target="_blank" rel="noreferrer" className="mb-media-card mb-tapinto-card"><b>TAP<span>into</span></b><div><span>EDUCATION FEATURE</span><h3>Why Robbinsville High School students created an app that now reaches thousands</h3><p>Read the local story behind Math Base, its student founders, and the need that inspired the platform.</p><strong>Read the article ↗</strong></div></a>
+    </div></section>
 
     <section className="mb-collab-gallery"><figure><Image src="/media/yale-mmaths-landscape.jpeg" alt="Math Base team at Yale MMATHS 2026" width={1560} height={1170}/><figcaption>01 · Yale MMATHS 2026</figcaption></figure><div><Image src="/media/instagram.png" alt="" width={42} height={42}/><span>FOLLOW ALONG</span><h2>More mathematics, in motion.</h2><p>Events, challenges, behind-the-scenes work, and the people helping Math Base grow.</p><a className="mb-button-light" href="https://www.instagram.com/math.base24/" target="_blank" rel="noreferrer">Open Instagram <span>↗</span></a></div></section>
   </main>;

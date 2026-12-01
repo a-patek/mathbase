@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { HeroScrollDemo } from "@/components/ui/demo";
 import HomeGallery from "@/components/HomeGallery";
+import MediaTicker from "@/components/MediaTicker";
 
 const proofLines = [
   ["Assumption", "Assume n is even."],
@@ -21,6 +22,8 @@ const branches = ["Number theory", "Combinatorics", "Graph theory", "Logic", "Al
 
 export default function Home() {
   return <main className="mb-home">
+    <MediaTicker />
+
     <section className="mb-home-hero">
       <div className="mb-home-intro">
         <div className="mb-kicker"><span/> Proof-based math learning</div>
@@ -60,11 +63,16 @@ export default function Home() {
       <div className="mb-branch-grid">{branches.map((branch,index)=><Link href="/learn" key={branch}><span>{["ℤ","◫","⌘","∀","∑","△"][index]}</span><strong>{branch}</strong><i>↗</i></Link>)}</div>
     </section>
 
+    <section className="mb-recent-press">
+      <a className="mb-recent-cover" href="/media/math-base-south-asian-times.pdf" target="_blank" rel="noreferrer"><Image src="/media/math-base-south-asian-times.png" alt="South Asian Times feature about Math Base" width={792} height={1080}/><span>View clipping ↗</span></a>
+      <div><span>RECENTLY AT MATH BASE</span><small>NOVEMBER 21–27, 2026 · THE SOUTH ASIAN TIMES</small><h2>Making advanced mathematics accessible to high schoolers.</h2><p>The South Asian Times profiles Math Base’s student-led work, free learning resources, competitions, and community of more than 5,000 students across the United States.</p><nav><a className="mb-button-primary" href="https://thesouthasiantimes.info/New-Jersey/news/making-advanced-mathematics-accessible-to-high-schoolers/10637" target="_blank" rel="noreferrer">Read the feature</a><a href="https://thesouthasiantimes.info/e-paper/news/november--vol-issue-/10693" target="_blank" rel="noreferrer">Browse the full issue</a><a href="/media/math-base-south-asian-times.pdf" download>Download PDF</a></nav></div>
+    </section>
+
     <section className="mb-yale-feature">
       <Image src="/media/yale-mmaths-landscape.jpeg" alt="Math Base team members at Yale MMATHS 2026 holding event shirts" width={1560} height={1170}/>
       <div><span>OUT IN THE MATH WORLD</span><h2>Math Base goes to Yale MMATHS.</h2><p>Taking the same curiosity we build online into a day of collaborative problem solving, competition, and mathematical community at Yale.</p><div><Link className="mb-button-primary" href="/collaborations-sponsors">See collaborations <span>→</span></Link><a className="mb-instagram-inline" href="https://www.instagram.com/math.base24/" target="_blank" rel="noreferrer"><Image src="/media/instagram.png" alt="" width={22} height={22}/> Follow @math.base24</a></div></div>
     </section>
 
-    <section className="mb-media-ribbon"><div><span>MATH BASE IN THE MEDIA</span><h2>A student-built idea reaching thousands.</h2><p>Read the story behind Math Base and follow its progress through community coverage and social updates.</p></div><div><a href="https://www.tapinto.net/towns/hamilton-and-robbinsville/sections/education/articles/why-robbinsville-high-school-students-created-app-that-now-reaches-thousands" target="_blank" rel="noreferrer">Read the TAPinto feature ↗</a><a href="https://www.instagram.com/p/De0HmgGAZ4p/" target="_blank" rel="noreferrer">View the featured post ↗</a></div></section>
+    <section className="mb-media-ribbon"><div><span>MATH BASE IN THE MEDIA</span><h2>A student-built idea reaching thousands.</h2><p>Read the story behind Math Base and follow its progress through community coverage and social updates.</p></div><div><a href="https://youthtoday.org/2026/11/mathbase-grew-out-math-opportunities-wanted-school/" target="_blank" rel="noreferrer">Read the Youth Today feature ↗</a><a href="https://www.tapinto.net/towns/hamilton-and-robbinsville/sections/education/articles/why-robbinsville-high-school-students-created-app-that-now-reaches-thousands" target="_blank" rel="noreferrer">Read the TAPinto feature ↗</a><a href="https://www.instagram.com/p/De0HmgGAZ4p/" target="_blank" rel="noreferrer">View the featured post ↗</a></div></section>
   </main>;
 }
