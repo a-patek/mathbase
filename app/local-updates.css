@@ -700,6 +700,17 @@ body.mathbase-shell > main.mb-lesson-page {
 .mb-youth-today-card { background: linear-gradient(145deg,#101529,#123349); }
 .mb-youth-today-card > b { color: #5eead4; font: 800 28px var(--font-manrope),Arial,sans-serif; letter-spacing: -.04em; }
 .mb-media-ticker { width: min(1180px,calc(100% - 68px)); min-height: 76px; margin: 24px auto 0; display: grid; grid-template-columns: 205px minmax(0,1fr); overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-radius: 14px; background: #0d1223; color: #fff; box-shadow: 0 12px 35px rgba(0,0,0,.15); }
+.mb-maa-feature { width: min(1180px,calc(100% - 68px)); margin: 18px auto 0; padding: 19px 24px; display: grid; grid-template-columns: 128px minmax(0,1fr) auto; align-items: center; gap: 24px; border: 1px solid rgba(255,255,255,.12); border-radius: 14px; background: linear-gradient(120deg,#101529,#17264d); color: #fff; box-shadow: 0 14px 38px rgba(0,0,0,.18); transition: transform .2s,box-shadow .2s; }
+.mb-maa-feature:hover { transform: translateY(-2px); box-shadow: 0 20px 48px rgba(0,0,0,.24); }
+.mb-maa-logo { height: 72px; padding: 7px 14px; display: grid; place-items: center; overflow: hidden; border-radius: 10px; background: #fff; }
+.mb-maa-logo img { width: 100%; height: 100%; object-fit: contain; }
+.mb-maa-copy { display: grid; gap: 5px; }
+.mb-maa-copy small { color: #8ca8ff; font-size: 10px; font-weight: 850; letter-spacing: .15em; }
+.mb-maa-copy strong { font: 500 24px var(--font-playfair),Georgia,serif; }
+.mb-maa-copy > span { color: #aeb9cc; font-size: 13px; line-height: 1.55; }
+.mb-maa-feature > b { padding: 12px 16px; border-radius: 8px; background: #315eea; color: #fff; font-size: 12px; white-space: nowrap; }
+.mb-collab-page > .mb-maa-feature { width: 100%; }
+.mb-maa-feature-collabs { margin-top: 24px; }
 .mb-collab-page > .mb-media-ticker { width: 100%; }
 .mb-media-ticker-label { padding: 16px 20px; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid rgba(255,255,255,.1); background: linear-gradient(120deg,#315eea,#263fa8); }
 .mb-media-ticker-label span { font-size: 10px; font-weight: 850; letter-spacing: .16em; }
@@ -715,6 +726,8 @@ body.mathbase-shell > main.mb-lesson-page {
 @keyframes mb-media-ticker-move { to { transform: translateX(-50%); } }
 @media(prefers-reduced-motion:reduce){.mb-media-ticker-track{width:100%;animation:none}.mb-media-ticker-group[aria-hidden="true"]{display:none}.mb-media-ticker-group{width:100%;overflow-x:auto}}
 @media(max-width:760px){.mb-media-ticker{width:calc(100% - 30px);grid-template-columns:1fr}.mb-collab-page>.mb-media-ticker{width:100%}.mb-media-ticker-label{padding:12px 18px;display:block;border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}.mb-media-ticker-label strong{margin-left:10px}.mb-media-ticker-group a{min-width:235px;padding:16px 24px}.mb-media-ticker-track{min-height:68px}}
+@media(max-width:760px){.mb-maa-feature{width:calc(100% - 30px);grid-template-columns:105px 1fr}.mb-collab-page>.mb-maa-feature{width:100%}.mb-maa-feature>b{grid-column:2;justify-self:start}.mb-maa-copy strong{font-size:21px}}
+@media(max-width:480px){.mb-maa-feature{grid-template-columns:1fr;padding:20px}.mb-maa-logo{width:150px;height:66px}.mb-maa-feature>b{grid-column:1}.mb-maa-copy>span{font-size:12px}}
 .mb-clipping-card { display: grid; grid-template-columns: 150px 1fr; gap: 26px; }
 .mb-clipping-card > img { width: 150px; height: 210px; object-fit: cover; object-position: top; box-shadow: 0 8px 22px rgba(0,0,0,.28); }
 @media(max-width:760px){.mb-recent-press{width:calc(100% - 30px);grid-template-columns:1fr}.mb-recent-cover{min-height:350px}.mb-recent-press>div{padding:34px}.mb-recent-press h2{font-size:32px}}

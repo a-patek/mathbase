@@ -24,6 +24,12 @@ export default function Home() {
   return <main className="mb-home">
     <MediaTicker />
 
+    <a className="mb-maa-feature" href="https://maa.org/math-values/mathbase-making-advanced-mathematics-accessible-to-high-schoolers/" target="_blank" rel="noreferrer">
+      <span className="mb-maa-logo"><Image src="/media/maa-logo.png" alt="Mathematical Association of America" width={600} height={600}/></span>
+      <span className="mb-maa-copy"><small>FEATURED BY MAA</small><strong>Math Base featured by MAA</strong><span>Read the Math Values story about making advanced mathematics accessible to high schoolers.</span></span>
+      <b>Read the feature ↗</b>
+    </a>
+
     <section className="mb-home-hero">
       <div className="mb-home-intro">
         <div className="mb-kicker"><span/> Proof-based math learning</div>
