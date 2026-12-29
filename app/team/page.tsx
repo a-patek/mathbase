@@ -39,18 +39,18 @@ const founders: Person[] = [
     glow: "hover:shadow-teal-300/10 hover:ring-teal-300/20",
     image: "/team/ayaan.png",
   },
-];
-
-const staff: Person[] = [
   {
     name: "Anirudh Dusi",
-    role: "Staff",
+    role: "Founder",
     focus: "Review • Rigor",
     description:
       "Supports problem review and mathematical precision, focusing on correctness, clarity, and consistent standards across published content.",
     accent: "from-indigo-300/30 via-indigo-300/10 to-transparent",
     glow: "hover:shadow-indigo-300/10 hover:ring-indigo-300/20",
   },
+];
+
+const staff: Person[] = [
   {
     name: "Rohit Vadi",
     role: "Staff",
